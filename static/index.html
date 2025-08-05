@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>习惯打卡应用</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>习惯打卡应用</h1>
+        
+        <!-- 添加新习惯表单 -->
+        <div class="section">
+            <h2>添加新习惯</h2>
+            <form id="habit-form">
+                <input type="text" id="habit-name" placeholder="习惯名称" required>
+                <textarea id="habit-description" placeholder="习惯描述（可选）"></textarea>
+                <button type="submit">添加习惯</button>
+            </form>
+        </div>
+        
+        <!-- 习惯列表 -->
+        <div class="section">
+            <h2>我的习惯</h2>
+            <div id="habits-list"></div>
+        </div>
+    </div>
+    
+    <!-- 模态框用于打卡 -->
+    <div id="record-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>打卡记录</h2>
+            <form id="record-form">
+                <input type="hidden" id="record-habit-id">
+                <label>
+                    <input type="checkbox" id="record-completed"> 完成
+                </label>
+                <textarea id="record-note" placeholder="备注（可选）"></textarea>
+                <button type="submit">提交记录</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- 模态框用于分析 -->
+    <div id="analysis-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>习惯分析</h2>
+            <div id="analysis-content"></div>
+        </div>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
